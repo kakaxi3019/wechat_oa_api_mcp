@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=59.6", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat_oa_api_mcp"
+version = "1.0.0"
+description = "微信公众号API MCP服务程序（支持本地部署） - 此 MCP 服务器仅限研究用途，禁止用于商业目的。WeChat Official Account API MCP server plus client SDK."
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Jupiter", email="jupiter3019@163.com" },
+]
+dependencies = [
+    "fastmcp",
+    "requests",
+]
+
+[project.urls]
+Homepage = "https://github.com/example/wechat_oa_api_mcp"
+
+[project.scripts]
+wechat_oa_api_mcp = "wechat_oa_api_mcp.server.app:run_server"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["wechat_oa_api_mcp*"]
